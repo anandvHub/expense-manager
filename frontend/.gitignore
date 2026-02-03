@@ -1,0 +1,23 @@
+# Node.js / Angular
+node_modules/
+dist/
+.angular/
+.vscode/
+.idea/
+
+# Build outputs
+*.js.map
+*.css.map
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
